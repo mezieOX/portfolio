@@ -972,8 +972,16 @@ body.dark .skill:hover .sk-mark {
 }
 
 .exp-company a:hover,
+.exp-place a:hover,
 .exp-points a:hover {
   color: var(--accent);
+}
+
+.exp-place a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  transition: color 0.25s var(--ease);
 }
 
 .exp-points a {

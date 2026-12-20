@@ -151,9 +151,10 @@ def main():
     y = section_title(c, "PROFILE", y)
     profile = (
         "Senior front-end and mobile engineer with 6+ years of experience "
-        "building and shipping React, Next.js and React Native products, from "
-        "SME operations platforms across Africa to iOS and Android apps released "
-        "on the App Store and Google Play. Strong in TypeScript, API integration, "
+        "building and shipping React, Next.js and React Native products. Currently "
+        "at Zapier on customer-facing web experiences for workflow automation. "
+        "Previously delivered SME platforms across Africa and iOS/Android apps on "
+        "the App Store and Google Play. Strong in TypeScript, API integration, "
         "state management, debugging and production delivery. Uses AI-assisted "
         "development daily (Cursor, prompt engineering) to build, refactor and "
         "test faster."
@@ -165,8 +166,19 @@ def main():
 
     jobs = [
         {
+            "role": "Senior Software Engineer",
+            "dates": "Oct 2026 – Present",
+            "company": "Zapier",
+            "place": "Remote, United States · Full-time",
+            "bullets": [
+                "Engineering on Zapier's customer-facing web product for workflow automation and integrations.",
+                "TypeScript and React within a remote, async team with clear written communication.",
+                "Partner with design and product on reliable, accessible UI in production.",
+            ],
+        },
+        {
             "role": "Senior Mobile Engineer",
-            "dates": "2025 – Present",
+            "dates": "2025 – Oct 2026",
             "company": "August Techie / Kindrel",
             "place": "Remote, India · Full-time",
             "bullets": [
@@ -236,6 +248,7 @@ def main():
 
     y = section_title(c, "SELECTED PROJECTS", y)
     projects = [
+        "Zapier · Workflow automation platform · https://zapier.com/",
         "Kindrel · React Native, GraphQL · kindrel.com",
         "ForgeDesk · Next.js work-order MVP · work-orders-rho.vercel.app",
         "BrandDrive · Next.js SME ops · branddrive.co",
