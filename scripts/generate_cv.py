@@ -169,7 +169,7 @@ def main():
             "role": "Senior Software Engineer",
             "dates": "Oct 2026 – Present",
             "company": "Zapier",
-            "place": "Remote, United States · Full-time",
+            "place": "Remote, United States · Part-time",
             "bullets": [
                 "Engineering on Zapier's customer-facing web product for workflow automation and integrations.",
                 "TypeScript and React within a remote, async team with clear written communication.",
