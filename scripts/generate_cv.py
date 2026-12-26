@@ -125,7 +125,7 @@ def draw_header(c: canvas.Canvas) -> float:
     c.drawCentredString(
         cx,
         y,
-        "Senior Software Engineer · Front-End, Mobile & Cloud",
+        "Senior Full-Stack Software Engineer · Web, Mobile & Cloud",
     )
     y -= 12
     c.setFont("Helvetica", 8.3)
@@ -150,13 +150,13 @@ def main():
 
     y = section_title(c, "PROFILE", y)
     profile = (
-        "Senior software engineer with 6+ years delivering React, Next.js, and "
-        "React Native products end to end. Currently at Zapier on customer-facing "
-        "web experiences for workflow automation and integrations. Background "
-        "includes SME operations platforms, fintech UI, and App Store / Google "
-        "Play releases. Comfortable across the stack: Node.js services, REST and "
-        "GraphQL APIs, MySQL and MongoDB, and AWS-hosted deployments. Strong "
-        "TypeScript, state management, debugging, and production ownership. Uses "
+        "Senior full-stack software engineer with 6+ years shipping React, Next.js, "
+        "React Native, and Node.js products from UI through APIs and data layers. "
+        "Currently at Zapier on customer-facing web experiences for workflow "
+        "automation and third-party integrations. Prior work spans SME operations "
+        "and fintech platforms (REST/GraphQL, MySQL, MongoDB), plus App Store and "
+        "Google Play releases. Builds and maintains services on AWS; strong "
+        "TypeScript, system design, debugging, and production ownership. Uses "
         "AI-assisted development daily (Cursor) to ship, refactor, and test faster."
     )
     y = draw_wrapped(c, profile, LEFT, y, WIDTH, size=8.3, leading=10.8)
@@ -171,73 +171,73 @@ def main():
             "company": "Zapier",
             "place": "Remote, United States · Part-time",
             "bullets": [
-                "Engineering on Zapier's customer-facing web product for workflow automation and integrations.",
-                "TypeScript and React within a remote, async team with clear written communication.",
-                "Partner with design and product on reliable, accessible UI in production.",
+                "Full-stack contributions on Zapier's customer-facing product for workflow automation and integrations.",
+                "TypeScript and React UI plus API integration patterns in a remote, async engineering team.",
+                "Partner with design, product, and platform engineers on reliable, accessible production features.",
             ],
         },
         {
-            "role": "Senior Mobile Engineer",
+            "role": "Senior Full-Stack Engineer (Mobile)",
             "dates": "2025 – Oct 2026",
             "company": "August Techie / Kindrel",
             "place": "Remote, India · Full-time",
             "bullets": [
-                "Lead React Native for Kindrel (family trees, chat, events, savings) on iOS and Android.",
-                "App Store and Play releases with RN CLI/Expo, GraphQL, TanStack Query, Redux Toolkit.",
-                "Day-to-day Cursor use for builds, refactors, and QA.",
-                "React DevTools / Chrome DevTools; closer design-to-dev handoff.",
+                "Lead full-stack mobile delivery for Kindrel (family trees, chat, events, savings) on iOS and Android.",
+                "GraphQL client and API integration with TanStack Query and Redux Toolkit; RN CLI/Expo releases.",
+                "App Store and Google Play shipping, production debugging, and performance tuning.",
+                "Close collaboration with backend and design on schema-driven features and handoff.",
             ],
         },
         {
-            "role": "Senior Front-End Engineer",
+            "role": "Senior Full-Stack Engineer",
             "dates": "2025",
             "company": "BrandDrive",
             "place": "Remote, Nigeria · Full-time",
             "bullets": [
-                "Next.js UI for invoicing, POS, inventory, and payments for SMEs.",
-                "Integrated REST APIs and Formik-driven forms across core money flows.",
-                "Collaborated with backend on MySQL-backed services; resolved production defects.",
+                "Full-stack Next.js features for invoicing, POS, inventory, and payments for SMEs.",
+                "Built REST API integrations and Formik-driven flows across core money movement.",
+                "Worked with Node/MySQL services on defects, data consistency, and production fixes.",
             ],
         },
         {
-            "role": "Senior Front-End / Mobile Engineer",
+            "role": "Senior Full-Stack Engineer",
             "dates": "2023 – 2025",
             "company": "Oneway",
             "place": "Remote, Nigeria · Full-time",
             "bullets": [
-                "React Native and web UI for inventory, POS, and self-checkout retail.",
-                "Owned storefront, inventory, and payment flows.",
-                "App Store and Play releases; production debugging with React DevTools.",
+                "End-to-end retail features on React Native and web: inventory, POS, and self-checkout.",
+                "Owned storefront, catalog, and payment flows across UI and REST integrations.",
+                "App Store and Play releases; traced production issues across client and API layers.",
             ],
         },
         {
-            "role": "Senior Front-End Engineer",
+            "role": "Senior Full-Stack Engineer",
             "dates": "2022 – 2024",
             "company": "IBX Exchange",
             "place": "Remote, Nigeria · Part-time / contract",
             "bullets": [
-                "React and Bootstrap UI for web/mobile trading and wallet apps.",
-                "Formik forms; performance and reliability fixes in production.",
+                "Full-stack UI for web and mobile trading and wallet apps (React, Bootstrap).",
+                "REST-integrated Formik flows; performance and reliability fixes in production.",
             ],
         },
         {
-            "role": "Junior Front-End Engineer",
+            "role": "Full-Stack Software Engineer",
             "dates": "2022",
             "company": "Osmaxin Developers",
             "place": "Remote, Nigeria",
             "bullets": [
-                "Oltem Logistics site and ops UI in Next.js (orders and tracking).",
-                "REST APIs and Formik forms; production-ready UI with the team.",
+                "Next.js client and ops experience for Oltem Logistics (orders and tracking).",
+                "REST API integration and Formik forms; shipped production-ready features with the team.",
             ],
         },
         {
-            "role": "Junior Front-End Engineer",
+            "role": "Full-Stack Software Engineer",
             "dates": "2020 – 2022",
             "company": "Ventlio",
             "place": "Hybrid / Remote, Nigeria",
             "bullets": [
-                "Early React web and mobile UI; shared Formik and Axios patterns.",
-                "Owned fixes, UX polish, and front-end maintenance in production.",
+                "Early React web and mobile features with shared Formik and Axios API patterns.",
+                "Owned fixes, UX polish, and full-stack maintenance across UI and integrations.",
             ],
         },
     ]
