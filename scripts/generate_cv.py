@@ -125,7 +125,7 @@ def draw_header(c: canvas.Canvas) -> float:
     c.drawCentredString(
         cx,
         y,
-        "Senior Front-End / Mobile Engineer | AI-Assisted Development",
+        "Senior Software Engineer · Front-End, Mobile & Cloud",
     )
     y -= 12
     c.setFont("Helvetica", 8.3)
@@ -150,14 +150,14 @@ def main():
 
     y = section_title(c, "PROFILE", y)
     profile = (
-        "Senior front-end and mobile engineer with 6+ years of experience "
-        "building and shipping React, Next.js and React Native products. Currently "
-        "at Zapier on customer-facing web experiences for workflow automation. "
-        "Previously delivered SME platforms across Africa and iOS/Android apps on "
-        "the App Store and Google Play. Strong in TypeScript, API integration, "
-        "state management, debugging and production delivery. Uses AI-assisted "
-        "development daily (Cursor, prompt engineering) to build, refactor and "
-        "test faster."
+        "Senior software engineer with 6+ years delivering React, Next.js, and "
+        "React Native products end to end. Currently at Zapier on customer-facing "
+        "web experiences for workflow automation and integrations. Background "
+        "includes SME operations platforms, fintech UI, and App Store / Google "
+        "Play releases. Comfortable across the stack: Node.js services, REST and "
+        "GraphQL APIs, MySQL and MongoDB, and AWS-hosted deployments. Strong "
+        "TypeScript, state management, debugging, and production ownership. Uses "
+        "AI-assisted development daily (Cursor) to ship, refactor, and test faster."
     )
     y = draw_wrapped(c, profile, LEFT, y, WIDTH, size=8.3, leading=10.8)
     y -= 10
@@ -194,9 +194,9 @@ def main():
             "company": "BrandDrive",
             "place": "Remote, Nigeria · Full-time",
             "bullets": [
-                "Next.js work on invoicing, POS, inventory, and payments for SMEs.",
-                "REST APIs and Formik forms for core product flows.",
-                "Shipped with product and design; fixed production issues on web.",
+                "Next.js UI for invoicing, POS, inventory, and payments for SMEs.",
+                "Integrated REST APIs and Formik-driven forms across core money flows.",
+                "Collaborated with backend on MySQL-backed services; resolved production defects.",
             ],
         },
         {
@@ -250,7 +250,7 @@ def main():
     projects = [
         "Zapier · Workflow automation platform · https://zapier.com/",
         "Kindrel · React Native, GraphQL · kindrel.com",
-        "ForgeDesk · Next.js work-order MVP · work-orders-rho.vercel.app",
+        "ForgeDesk · Next.js + Node.js work-order MVP · work-orders-rho.vercel.app",
         "BrandDrive · Next.js SME ops · branddrive.co",
         "Oneway · React Native retail suite · tryoneway.com",
         "IBX · React trading/wallet UI · ibxp2p.com",
@@ -264,36 +264,34 @@ def main():
 
     y = section_title(c, "SKILLS", y)
     skill_lines = [
-        ("Languages: ", "JavaScript (ES6+), TypeScript, HTML5, CSS3"),
         (
-            "Frameworks & Runtimes: ",
-            "React.js, Next.js, React Native (CLI & Expo), React Navigation, Electron, Vite, Node.js",
+            "Languages: ",
+            "JavaScript (ES6+), TypeScript, Python, Go, PHP, HTML5, CSS3",
         ),
         (
-            "State & Data: ",
-            "Redux Toolkit, React Context, TanStack Query, Axios, REST, GraphQL, Firebase, Supabase",
+            "Front-End & Mobile: ",
+            "React.js, Next.js, React Native (CLI & Expo), React Navigation, Electron, Vite, Tailwind CSS, Bootstrap, Chakra UI",
         ),
-        ("Forms & Validation: ", "Formik, Yup"),
-        ("UI & Design: ", "Tailwind CSS, Bootstrap, Chakra UI, Figma"),
+        (
+            "Back-End & APIs: ",
+            "Node.js, NestJS, Express, REST, GraphQL, Python, PHP, Go, Axios, Postman",
+        ),
+        (
+            "Databases & Data: ",
+            "MySQL, MongoDB, PostgreSQL, Redis, Firebase, Supabase; TanStack Query, Redux Toolkit, React Context",
+        ),
+        ("Forms & Quality: ", "Formik, Yup, Jest, React Testing Library, ESLint, Prettier"),
+        (
+            "Cloud & DevOps: ",
+            "AWS (EC2, S3, Lambda, RDS, API Gateway, IAM, CloudWatch), Git, GitHub Actions, CI/CD, Vercel, npm, Yarn",
+        ),
         (
             "Mobile Delivery: ",
             "Xcode, Android Studio, EAS Build & Submit, TestFlight, App Store Connect, Google Play Console",
         ),
         (
-            "Testing & Code Quality: ",
-            "Jest, React Testing Library, ESLint, Prettier, React DevTools, Chrome DevTools",
-        ),
-        (
-            "Tooling & DevOps: ",
-            "Git, GitHub, GitHub Actions, CI/CD, npm, Yarn, Postman, Vercel",
-        ),
-        (
-            "AI-Assisted Development: ",
-            "Cursor, prompt engineering, AI-assisted coding, refactoring and testing",
-        ),
-        (
-            "Key Packages: ",
-            "Axios, TanStack Query, Redux Toolkit, Formik, Yup, React Navigation, Expo SDK",
+            "Design & Tooling: ",
+            "Figma, React DevTools, Chrome DevTools, Cursor, AI-assisted coding and prompt engineering",
         ),
     ]
     for label, body in skill_lines:
@@ -320,7 +318,7 @@ def main():
         "B.Sc. Computer Science, Nnamdi Azikiwe University, Awka",
         "Osmaxin Developers, Web & mobile training",
         "ApTech Computer Education, HTML5 / CSS3 / JavaScript",
-        "Udemy (React, Next.js, Vite) · freeCodeCamp projects",
+        "Udemy (React, Next.js, Node.js, AWS, Vite) · freeCodeCamp projects",
         "Clever Programmer (React) · CodeWithMosh (React Native)",
     ]
     for item in education:
